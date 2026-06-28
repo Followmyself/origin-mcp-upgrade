@@ -1,0 +1,30 @@
+[
+  {
+    "name": "colormap",
+    "controls": "color map for heatmap, contour, image, and matrix color plots",
+    "aliases": ["色带", "色标", "热图配色", "颜色映射", "color map", "colour map"],
+    "chart_types": ["heatmap", "contour", "image", "matrix_heatmap", "surface3d"],
+    "status": "implemented",
+    "setter": "origin_set_colormap(palette_name=..., reverse=..., log_scale=...)",
+    "origin_route": "originpro layer.colormap with LabTalk palette fallback",
+    "notes": "Use origin_palette_catalog to browse available palettes."
+  },
+  {
+    "name": "contour_levels",
+    "controls": "contour level count and boundaries",
+    "aliases": ["等值线级别", "等高线级别", "levels", "contour levels"],
+    "chart_types": ["contour", "heatmap", "surface3d"],
+    "status": "implemented",
+    "setter": "origin_set_contour_levels(num_levels=..., min_level=..., max_level=..., interval=..., fill_contours=...)",
+    "origin_route": "LabTalk set %C contour properties"
+  },
+  {
+    "name": "color_scale_limits",
+    "controls": "color scale minimum, maximum, and auto-scaling",
+    "aliases": ["色标范围", "色阶范围", "color scale", "color limits", "clim"],
+    "chart_types": ["heatmap", "contour", "image", "matrix_heatmap", "surface3d"],
+    "status": "implemented",
+    "setter": "origin_set_color_scale(min_value=..., max_value=..., auto_scale=...)",
+    "origin_route": "originpro layer.colormap with LabTalk palette fallback"
+  }
+]
